@@ -1,0 +1,13 @@
+rules:
+  - id: valid-rule-for-comparison
+    pattern: hashlib.md5(...)
+    message: Insecure MD5 usage.
+    languages: [python]
+    severity: WARNING
+
+  - id: malformed-rule-bad-key
+    # "patern" is misspelled -- should be "pattern" -- this rule should be skipped
+    patern: eval(...)
+    message: This rule is intentionally broken to trigger skipped_rules.
+    languages: [python]
+    severity: WARNING

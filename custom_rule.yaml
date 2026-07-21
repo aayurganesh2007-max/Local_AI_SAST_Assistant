@@ -1,0 +1,6 @@
+rules:
+  - id: custom-minimal-metadata-rule
+    pattern: eval(...)
+    message: "Use of eval() detected -- this is a custom rule"
+    languages: [python]
+    severity: WARNING
